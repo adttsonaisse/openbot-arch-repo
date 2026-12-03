@@ -1,6 +1,6 @@
 # Maintainer: openbot-arch-repo contributors
 pkgname=openbot-bin
-pkgver=0.81.3
+pkgver=0.82.0
 pkgrel=1
 pkgdesc="A local-first multi-agent desktop workspace (prebuilt AppImage)"
 arch=('x86_64' 'aarch64')
@@ -66,10 +66,10 @@ sha256sums=(
   '59332c2016e4c4133f07ca2155901752d8c89d6303db5bf3b82f5cbbddaed2d4'
 )
 sha256sums_x86_64=(
-  '9d384b83bb60b430636e0fc82b3b02d5b8b39f259d837b9b51747dbb80e31664'
+  '31dd278130f349b1fc5464a374e5298e89cebf18149c24022c0137a3659f24d4'
 )
 sha256sums_aarch64=(
-  'e1f9b9679439916360ab2fb5c9fd35d4732c835bfe4db570184e53376ea4314c'
+  '1690ba6316227f54a2497f86c3c7a0dc1b3d89f67eb8b4c8ed7a830e13e52c8e'
 )
 
 prepare() {
